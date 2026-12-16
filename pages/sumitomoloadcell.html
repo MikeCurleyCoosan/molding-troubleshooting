@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+    <title>Sumitomo Load Cell calibration </title>
+  </head>
+  <body>
+  
+	  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+		  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+			  <ul class="navbar-nav mr-auto">
+			    <li class="nav-item active">
+				  <a class="nav-link" href="../index.html">Home <span class="sr-only">(current)</span></a>
+			    </li>
+			  </ul>
+		  </div>
+	  </nav>
+		
+		
+    <div class="container">
+      <div class="jumbotron">
+        <h1>Sumitomo Load Cell Calibration </h1>      
+        <p>If objective of this procedure is to verify that the loadcell on the SE220HS/HSZ machines are set correctly.
+          A load cell is a transducer that is used to convert a force into an electrical signal. The loadcell verification 
+          on the molding machine directly impacts all pressure settings on the machine (i.e hold pressure, back pressure and Injection pressure)
+        </p>
+
+      </div>
+
+
+      <h3> Loadcell Calibration on SE220HS/HSZ machines</h3>
+      <p> 1. After each machine power up, and auto calibration of the screw is required. Verify the loadcell reset value is set to "UNDONE" 
+        on the IO check screen (CTRL + F2")
+      </p>
+      <img src="../images/Undone.jpg" class="img-fluid" alt="loadcell undone">
+      <p> 2. Ensure the barrel temperatures have risen to the normal operating range, the 15 minute soak timer has expired and the injection
+        unit is fully retracted.
+      </p>
+      <img src="../images/barreltemps.jpg" class="img-fluid" alt="barrel temperatures">
+      <p> 3. By pushing any one of the following buttons "Auto Purge", "Inject Forward", "Screw pullback", or "Plasticize" the machine will 
+        perform an automatic loadcell calibration cycle. YOU ARE NOT DONE.
+      </p>
+      <p> 4. Ensure that the Auto-purge parameters are set as shown below.</p>
+      <img src="../images/Autopurge.jpg" class="img-fluid" alt="Autopurge parameters">
+      <p> 5. Press the autopurge button and allow the machine to complete ad full auto purger sequence. It is important to purge
+        with the specific autopurge parameters listed above before performing a load cell calibration. This stabilizes the machine
+        performance before executing the final verification. See graph below.
+      </p>
+      <img src="../images/autopurge3.jpg" class="img-fluid" alt="Autopurge parameters">
+      <p> 6. Go to the I/O Check screen (CTRL + F2") across from "Load cell" and in the reset column press "DONE" and
+        a dropdown will appear. Select "UNDONE"
+      </p>
+      <img src="../images/undone2.jpg" class="img-fluid" alt="Loadcell undone">
+      <p> 7.  By pushing any one of the following buttons "Auto Purge", "Inject Forward", "Screw pullback", or "Plasticize" the machine will </p>
+        perform an automatic loadcell calibration cycle. YOU ARE NOT DONE.</p>
+      <p> 8. Complete steps 6 & 7 above 5 more times. This will verify the stability of the loadcell</p>
+      <p> 9. Now you need to access the "Maintenance History" screens to compare max and min offset values. To do this press 
+        [CTRL] and [UP] keys at the same time to access the password pop-up box. Please input the user password "7777".
+        Push [CTRL] and [F4] at the same time to display the "Maintenance History" screen. The variation between max and min
+        should be less than 100, otherwise you will need to complete the steps given below.
+      </p>
+      <img src="../images/maintenancehistory.jpg" class="img-fluid" alt="Maintenance History">
+      <h3>If variation is greater than 100 the following steps need to be completed.</h3>
+      <p> 1.</p>
+      <p> 2.</p>
+
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+  </body>
+</html>
