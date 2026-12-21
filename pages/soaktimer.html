@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+    <title>Soak Timers on Fanuc </title>
+  </head>
+  <body>
+  
+	  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+		  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+			  <ul class="navbar-nav mr-auto">
+			    <li class="nav-item active">
+				  <a class="nav-link" href="../index.html">Home <span class="sr-only">(current)</span></a>
+			    </li>
+			  </ul>
+		  </div>
+	  </nav>
+		
+		
+    <div class="container">
+      <div class="jumbotron">
+        <h1>Soak Timer on FANun </h1>      
+        <p>Soak Timers are categorised as “Nozzle/Barrel” (NZL+BRL) and “Mold”. Generally, only the “Nozzle/Barrel” soak timer is active, 
+            unless specified otherwise by Injection Molding SME’s. 
+            “Nozzle/Barrel” section soak timer disables screw operation until a certain time elapses after the actual temperatures in all 
+            nozzle and barrel zones reach the specified temperatures (Set Temperatures). The time required to elapse is typically 30 minutes 
+            and cannot be shorter than 5 minutes. In other words, soak timer is used when IMM is in heat-up mode, timers start to count down 
+            before the IMM can be purged and/or operated.
+            “Mold” section soak timer disables molding operation until a certain time elapses after all actual mold temperatures reach specified 
+            temperatures. This soak timer is generally disabled, unless specified otherwise by Injection Molding SME’s.
+            </p>
+
+      </div>
+    </div>
+
+
+      <h3> Soak Timers</h3>
+      <p> 1. If the barrel enters soak timer, navigate to the Heater Manage page</p>
+      <img src="../images/heatermanage.jpg" class="img-fluid" alt="heater manage">
+      <p> The soak timer is automatically set to 30 minutes.The operator may adjust the Adj value between 0–25 minutes.
+        This adjusted value is deducted from the standard 30-minute soak time, resulting in a reduced soak duration.
+      </p>
+      <img src="../images/soaktimers.jpg" class="img-fluid" alt="soak timers">
+      <p> 3. Once the soak timer has completed, the adjustment (Adj) will automatically reset back to 0. 
+        This function is in place to protect the screw from cold start-up conditions, where a minimum soak time of 30 minutes is required.</p>
+      <img src="../images/timers3.jpg" class="img-fluid" alt="timers"> 
+      <p> 4. NOTE: The soak timer adjustment (Adj) must not be modified during cold start-up conditions. 
+        A full 30-minute soak time is mandatory for all cold start-ups. This requirement is critical to prevent damage 
+        to the screw, including the risk of breakage.</p>
+      <img src="../images/timers4.jpg" class="img-fluid" alt="timers"> 
+
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+  </body>
+</html>
